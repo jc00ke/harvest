@@ -1,3 +1,9 @@
+> [!IMPORTANT]
+> I have stopped being a customer and user of Harvest after 15+ years.
+> The new owners, Bending Spoons, have increased the rates so much that it is no longer remotely affordable.
+> I have yet to personally experience this kind of toxic value extraction,
+> so I'm done with Harvest, and I'll be looking to replace my use of their [other products](https://en.wikipedia.org/wiki/Bending_Spoons#Acquisition_history).
+
 # harvest
 
 A command-line tool for managing your Harvest time entries, projects, and tasks, built on the [Harvest API v2](https://help.getharvest.com/api-v2/). It also includes an [interactive TUI](#interactive-tui) (`harvest -ui`) for browsing and editing your timesheet from the terminal.
